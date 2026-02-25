@@ -1,0 +1,46 @@
+# .gitignore for .NET / Visual Studio projects
+
+# Visual Studio / Rider
+.vs/
+.idea/
+
+# Build outputs
+bin/
+obj/
+Debug/
+Release/
+
+# Compiled files
+*.dll
+*.exe
+*.ilk
+*.pdb
+
+# NuGet packages
+*.nupkg
+packages/
+*.snupkg
+
+# Visual Studio cache files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET build files
+project.assets.json
+*.deps.json
+*.runtimeconfig.json
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Publish output
+publish/
